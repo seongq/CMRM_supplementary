@@ -150,8 +150,7 @@
         <div class="detail-card"><strong>Regularization weights</strong>&#955;<sub>r</sub> was searched from 0.01 to 1 in increments of 0.01. We used &#955;<sub>r</sub> = 0.1 for all reliability measures. Several values improved performance, but differences were not statistically significant.</div>
         <div class="detail-card"><strong>Model selection</strong>Checkpoints were selected based on validation F1-score.</div>
       </div>
-      <div class="control-note"><strong>L<sub>CE</sub> + L<sub>CLS</sub>.</strong> This setting corresponds to the first row of Table 2 in the paper. It uses the classification losses L<sub>CE</sub> and L<sub>CLS</sub> without the regularization term L<sub>reg</sub>. It is comparable to modality dropout method.</div>
-    </section>
+          </section>
 
     <section id="results">
       <h2>Additional Results</h2>
@@ -185,7 +184,7 @@
           </tbody>
         </table>
       </div>
-      <p class="table-note">This supplementary table expands Table 1 in the paper with 95% confidence intervals and additional comparisons. Avg and Best retain the paper&#8217;s definitions. The reported M3 Net, MGLRA and ConxGNN results are from [14], [16], [15] respectively. The reported DialogueGCN [12] and DialogueRNN [8] results are taken from M3Net [14]. Citation numbers follow the paper&#8217;s reference list. The L<sub>CE</sub> + L<sub>CLS</sub> row corresponds to the first row of Table 2 and uses no L<sub>reg</sub>. Values after &#177; are 95% confidence-interval half-widths over ten seeds.</p>
+      <p class="table-note">This supplementary table expands Table 1 in the paper with 95% confidence intervals and additional comparisons. Avg and Best retain the paper&#8217;s definitions. The reported M3 Net, MGLRA and ConxGNN results are from [14], [16], [15] respectively. The reported DialogueGCN [12] and DialogueRNN [8] results are taken from M3Net [14]. Citation numbers follow the paper&#8217;s reference list. The + L<sub>CE</sub> + L<sub>CLS</sub> row is the classification-only baseline from the first row of Table 2: it uses the classification losses L<sub>CE</sub> and L<sub>CLS</sub> without L<sub>reg</sub>. This provides a baseline comparable to modality dropout. Values after &#177; are 95% confidence-interval half-widths over ten seeds.</p>
     </section>
 
     <section id="references">
